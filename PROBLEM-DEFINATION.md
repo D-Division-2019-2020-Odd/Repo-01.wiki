@@ -5,7 +5,7 @@
 |1|which kind of machine|Atomatic|
 |2|what should be the dimension machine|W 2ft L 2ft B 2ft|
 |3|How much itmust cost|less then 4000|
-|4|what type of the bag must be there|medicine,bread career|
+|4|what type of the bag must be there|medicinl,bread career|
 |5|what are the other expected features|atomatic,code system|
 |6|what type of material must be used to make machine|Light weight matrials|
 |7|what should be the maximum capacity of workload machine should take per min|1|
@@ -13,3 +13,4 @@
 |9|what should be the size of the bag|W 10.5cm L 14.5cm|
 |10|it should be the portable or not|yes|
 |11|Quality of the paper|newspaper,paper roll|
+|12|
