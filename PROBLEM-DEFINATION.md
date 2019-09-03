@@ -13,7 +13,7 @@
 |9|what should be the size of the bag|W 10.5cm L 14.5cm|
 |10|it should be the portable or not|yes|
 |11|Quality of the paper|newspaper,paper roll|
-|12|
+|12| what 
 ### Identify client's objectives
 Step 1 : Prepare a list of design objectives;
 
