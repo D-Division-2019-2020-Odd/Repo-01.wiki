@@ -52,7 +52,7 @@ A bag manufacturing company has received requirement from malls to design and ma
 A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft.
 
 ## Identify the function:
-### ## |sl.no|	Function|
+|sl.no|	Function|
 |-|-|
 |1|	automatic machine|
 |2|	folding the paper|
