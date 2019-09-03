@@ -15,10 +15,19 @@
 |11|Quality of the paper|newspaper,paper roll|
 |12|
 ### Identify client's objectives
-Step 1 : Prepare a list of design objectives:
+Step 1 : Prepare a list of design objectives;
+
 | sl.No | Objectives |
 |-------|------------|
-| 01 | user friendly |
-| 02 | portable |
-| 03 | quality of paper |
-| 04 | automatic |
+| 1 | user friendly |
+| 2 | portable |
+| 3 | quality of paper |
+| 4 | automatic |
+
+ pair-wise comparison chart
+
+| objectives | automatically | portable | consumer friendly | total |
+|------------|---------------|----------|-------------------|-------|
+| automatically | ## | 0 | 0 | 0 |
+| portable | 1 | ## | 1 | 2 |  
+| consumer friendly | 0 | 1 | ## | 1 |
