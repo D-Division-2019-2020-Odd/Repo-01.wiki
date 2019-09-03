@@ -16,9 +16,9 @@
 |12|
 ### Identify client's objectives
 Step 1 : Prepare a list of design objectives:
-|sl.No|Objectives|
-|-----|----------|
-|01|user friendly|
-|02|portable|
-|03|quality of paper|
-|04|automatic|
+| sl.No | Objectives |
+|-------|------------|
+| 01 | user friendly |
+| 02 | portable |
+| 03 | quality of paper |
+| 04 | automatic |
