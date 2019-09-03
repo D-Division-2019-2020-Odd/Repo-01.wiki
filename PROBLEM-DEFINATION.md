@@ -14,3 +14,11 @@
 |10|it should be the portable or not|yes|
 |11|Quality of the paper|newspaper,paper roll|
 |12|
+Identify client's objectives
+Step 1 : Prepare a list of design objectives:
+
+|sl.No|	Objectives|
+|01|user friendly|
+|02|portable|
+|04|quality of paper|
+|05|automatic|
