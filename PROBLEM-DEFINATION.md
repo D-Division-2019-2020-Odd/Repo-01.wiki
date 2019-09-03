@@ -3,7 +3,7 @@
 |SL.NO|Questions|answer|objective,Function,constraint|
 |-----|---------|------|-----------------------------|
 |1|which kind of machine|Atomatic|
-|2|what should be the dimension machine|W 2ft L 2ft B 2ft|
+|2|what should be the dimension machine|W1 l2 b2|
 |3|How much itmust cost|less then 4000|
 |4|what type of the bag must be there|medicinl,bread career|
 |5|what are the other expected features|atomatic,code system|
