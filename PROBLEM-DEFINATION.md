@@ -8,51 +8,59 @@ A bag manufacturing company has received requirement from malls to design and ma
 |2|user friendly machine or not|	user friendly|	*|		
 |3|cost of the machine|   	less than 3000|			*|
 |4|size of the machine|	H-2ft,L-3ft,W-2ft|			*|
-5size of the bag to be manufactured				*
-6single colour paper bag or differentcolour to be used	any colour	*	*	
-7paper bags with handle or not	any type	*	*	
-8paper bags purpose	commerial purpose	*		
-9portable machine or not	portable	*		
-10plane or printed paper bag	any type	*		
-11quality of paper used	newspaper			*
-12remote or computer operatable machine	remote control			*
-Identify client's objectives
-Step 1 : Prepare a list of design objectives:
+|5|size of the bag to be manufactured|				*|
+|6|single colour paper bag or differentcolour to be used	|any colour|	*|	*|	
+|7|paper bags with handle or not	|any type	|*|	*|	
+|8|paper bags purpose	|commerial purpose|*|		
+|9|portable machine or not|	portable|	*|		
+|10|plane or printed paper bag	|any type	|*|		
+|11|quality of paper used|	newspaper|			*|
+|12|remote or computer operatable machine|	remote control			*|
 
-sl.No.	Objectives
-01	user friendly
-02	any colour
-03	any type of bag
-04	commerial
-05	portable
-06	any type
-07	newspaper
-08	stable
-09	automatic
-Pair-wise comparison chart
-## objectives	stable	portable	automatic	user friendly	total
-stable	***	1	1	1	3
-portable	0	***	0	0	0
-automatic	0	1	***	1	2
-user friendly	0	1	0	***	1
-Problem definition version1.1
+### **Identify client's objectives**
+### Step 1 : Prepare a list of design objectives:
+
+|sl.No.|Objectives|
+|-|-|
+|01	|user friendly|
+|02	|any colour|
+|03	|any type of bag|
+|04	|commerial|
+|05	|portable|
+|06	|any type|
+|07	|newspaper|
+|08	|stable|
+|09	|automatic|
+
+### Pair-wise comparison chart
+|## objectives|	stable|	portable|	automatic	|user friendly|	total|
+|stable	|***	|1	|1	|1|	3|
+|portable|	0|	***|	0|	0|	0|
+|automatic|	0|	1|	***|	1|	2|
+|user friendly|	0|	1|	0|	***|	1|
+
+### Problem definition version1.1
 A bag manufacturing company has received requirement from malls to design and manufacture paper bags. its now looking for a machine which can make a paper bags. the machine should be fully automatic and userfriendly the machine should be portable, the paper bags must manufactured using newspaper for the use of medical purpose.
 
-Identify constraints:
-sl.no.	Constraints
-01	cost of the machine should be less tan 3000
-02	size of the machine is as follows L-3ft,W-2ft,H-2ft
-Problem definition version1.2:
+### Identify constraints:
+|sl no.|	Constraints|
+|-|-|
+|01	|cost of the machine should be less tan 3000|
+|02|	size of the machine is as follows L-3ft,W-2ft,H-2ft|
+
+### Problem definition version1.2:
 A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.The machine should cost less than 3000 and size of the machine should be as follows L-3ft,W-2ft,H-2ft.
 
-Identify the function:
-sl.no	Function
-1	automatic machine
-2	folding the paper
-3	transport of paper
-4	cutting the paper
-5	gluing the paper
-6	end folding of paper
-7	indication of end of process
-Problem Definition version1.3:
+## Identify the function:
+### ## |sl.no|	Function|
+|-|-|
+|1|	automatic machine|
+|2|	folding the paper|
+|3|	transport of paper|
+|4|	cutting the paper|
+|5|	gluing the paper|
+|6|	end folding of paper|
+|7|	indication of end of process|
+
+### Problem Definition version1.3:
 A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags.It is now looking for a machine which can make paper bags.the machine should be automatic. It contains the process of folding the paper,transport of paper,cutting of paper,gluing the paper,end folding of paper and indication of end of process.
