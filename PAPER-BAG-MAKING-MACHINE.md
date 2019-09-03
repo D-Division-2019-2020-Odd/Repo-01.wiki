@@ -16,6 +16,7 @@ Paper bags have traditionally been presented as the environment friendlier optio
 introduction of jute bags, paper bags were the most commonly used for shopping purposes .The natural fibers of paper, and the
 renewable resource used has a positive image, as the increase in volume of the paper bags, likely to be sent to the landfill, have now
 taken over a new role in the recycling options which are firmly established.
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Paper%20bag%20Machine%20image%202.png?raw=true)
 ##   METHODOLOGIES
 As discussed above, our initial work involved designing paper bag. This project aimed at manufacturing the paper bag in large
 quantity. However the paper bag manufacturing unit must be compact, cheaper and should have reduced maintenance than the
