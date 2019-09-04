@@ -1,3 +1,18 @@
+# CASE STUDY
+
+### Need statement : PAPER BAG MANUFACTURING MACHINE
+### Designers       : VINOD, BHARAT, AADILNAWAZ, MOHAN
+### Clients         : SANJEEV KAVALE
+### User            : SANJEEV KAVALE
+
+
+
+
+
+
+
+
+
 # DESIGNS ANALYSIS
 
 1. Automated Paper Bag making machine.
