@@ -31,7 +31,11 @@ power supply is on feeding mechanism (pushing motor) starts and push paper on co
 conveyer, IR sensor (infrared radiation) detect it and send signal to conveyer motor through controlling circuit. Conveyer starts
 and paper moves on. When it reaches in gluing area second sensor detected it and send signal to controller and controller send
 sign to glue motor. Glue motor start upto paper present below it when paper passout it automatically get off. From conveyer
-paper feed on flapping mechanism and bye pushing it on get actuated and paper gets fl. CONCLUSION
+paper feed on flapping mechanism and bye pushing it on get actuated and paper gets fl. 
+
+
+(https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FUS220925-Paper_bag_machine_%25281%2529.jpg&imgrefurl=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AUS220925-Paper_bag_machine_(1).jpg&docid=3UZwkqPQZtdp0M&tbnid=9hCfyQlIDHxt7M%3A&vet=10ahUKEwi3ksbB4bbkAhXCiHAKHdKSDwYQMwhtKAQwBA..i&w=1977&h=3059&bih=754&biw=1536&q=paper%20bag%20machine%20photos&ved=0ahUKEwi3ksbB4bbkAhXCiHAKHdKSDwYQMwhtKAQwBA&iact=mrc&uact=8)
+
 
 ### How it works?
 Step 1: Roll Paper Feeding and Folding Roll paper feeding is the actual initial stage of the operation of the device.The unwind at this part unwinds
