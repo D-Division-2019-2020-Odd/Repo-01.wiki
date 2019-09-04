@@ -31,12 +31,9 @@ power supply is on feeding mechanism (pushing motor) starts and push paper on co
 conveyer, IR sensor (infrared radiation) detect it and send signal to conveyer motor through controlling circuit. Conveyer starts
 and paper moves on. When it reaches in gluing area second sensor detected it and send signal to controller and controller send
 sign to glue motor. Glue motor start upto paper present below it when paper passout it automatically get off. From conveyer
-paper feed on flapping mechanism and bye pushing it on get actuated and paper gets fl. 
+paper feed on flapping mechanism and bye pushing it on get actuated and paper gets fl.  
 
-
-(https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FUS220925-Paper_bag_machine_%25281%2529.jpg&imgrefurl=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AUS220925-Paper_bag_machine_(1).jpg&docid=3UZwkqPQZtdp0M&tbnid=9hCfyQlIDHxt7M%3A&vet=10ahUKEwi3ksbB4bbkAhXCiHAKHdKSDwYQMwhtKAQwBA..i&w=1977&h=3059&bih=754&biw=1536&q=paper%20bag%20machine%20photos&ved=0ahUKEwi3ksbB4bbkAhXCiHAKHdKSDwYQMwhtKAQwBA&iact=mrc&uact=8)
-
-
+![Techincal process](https://www.sahilgraphics.co.in/wp-content/uploads/2018/08/technical-process.jpg)
 ### How it works?
 Step 1: Roll Paper Feeding and Folding Roll paper feeding is the actual initial stage of the operation of the device.The unwind at this part unwinds
 the film in the form of rolls into the machine from a feeder roll.The film unwinds in a manner that it gets folded appropriately into the infeed
@@ -71,6 +68,7 @@ together and later transports them to the conveyor.The stacking devices are of v
 also the layout of the machine.On the belt, the conveyor transmits the different pieces of paper bags to the ejection point from where you may
 now pick them
 
+![Automatic machine](https://4.imimg.com/data4/AO/BR/MY-28037573/paper-bag-making-machine-500x500.png)
 ## Why should paper bags must be used ? Its Advantages and solution to arising problem
 Fine Quality: The foremost benefit of manufacturing paper bag from the automatic machine is the finest quality one can achieve throughout the
 process of production. When we make paper bags from traditional methods, the quality of the product doesn&#39;t remain same throughout the
@@ -85,6 +83,7 @@ Saves Manpower: The automatic machine saves the working capacity of a person and
 machine have the different working capacity. A machine can work more effectively than a person and require fewer work breaks than a man.
 You can have a good level of production with the machine. A machine can multiply your production level within the same time.
 
+![Manufacturing machine](https://img2.exportersindia.com/product_images/bc-full/dir_8/236694/paper-bag-making-machine-82086.jpg)
 ### Different paper bags :
 -Bread paper bags -Shopping Paper bags -Clothing paper bags -Leisure paper bags -Fruit paper bags
 
@@ -98,6 +97,7 @@ A. Applications
 3) For Broachers
 4) For Pharmaceutical Application
 
+![Manufacturing machine](https://5.imimg.com/data5/TestImages/WG/NX/VI/SELLER-4048145/semi-automatic-paper-bag-making-machine-500x500.jpg)
 ### CONCLUSION
 We have design and develop an automated Paper bag making machine for different objectives and to integrate all the objectives
 together using microcontroller. our work is not only of good feasibility, high efficiency, but also with high robustness. Main purpose
