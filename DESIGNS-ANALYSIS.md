@@ -1,9 +1,3 @@
-# CASE STUDY
-
-### Need statement : PAPER BAG MANUFACTURING MACHINE
-### Designers       : VINOD, BHARAT, AADILNAWAZ, MOHAN
-### Clients         : SANJEEV KAVALE
-### User            : SANJEEV KAVALE
 
 
 
