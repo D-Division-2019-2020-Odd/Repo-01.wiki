@@ -8,3 +8,6 @@
 |3| Set the of bag of required size|Paper bag with the required size|
 |4| Design of bag | Paper with the required design and shape|
 
+
+
+
