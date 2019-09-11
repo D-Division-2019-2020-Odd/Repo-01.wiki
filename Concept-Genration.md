@@ -24,3 +24,6 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  |3 | Applying Glue  | Side glue & Bottom Pasting |
  |4 | Print Colour   | Choosing Colour & Water based ink |
  |5 | Process End    | By indication with light   | 
+
+
+![Fuction Tree](https://github.com/D-Division-2019-2020-Odd/Repo-01/commit/e4fe9595686371fd336fa19ef9e01bedd0bea1cf#diff-5c745721f699bf1514d900212bc7d896)
