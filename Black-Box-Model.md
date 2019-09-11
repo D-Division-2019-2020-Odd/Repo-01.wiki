@@ -1,4 +1,10 @@
 # PAPER BAG MAUFACTURING MACHINE
+
+## Problem definition
+
+Design a paper bag manufacturing machine which is automatic and labour friendly. The machine should be portable and perfect in dimensions . The cost shoud be less than 4000Rs . The size of bag must be of width 10.5cm and length 14.5cm.The machine should execute design and control of frame work.The machine should fold the paper,transport the paper,cut the paper,stick the paper,press in it's shape and indicate the completion of process
+
+
 ## INPUTS AND OUTPUTS OF MACHINE
 
 |  | INPUTS     |  OUTPUTS     |
