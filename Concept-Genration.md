@@ -16,6 +16,11 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ![Black box](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Black%20Box.png)
 
-
-
-
+##  Fuctions Of System 
+ |  |  Fuctions    |   Sub Fuctions    |
+ |--|------------- |-----------------  |
+ |1 |Cutting of paper| Precise cutting|
+ |2 |Folding of paper | At required size|
+ |3 | Applying Glue  | Side glue & Bottom Pasting |
+ |4 | Print Colour   | Choosing Colour & Water based ink |
+ |5 | Process End    | By indication with light   | 
