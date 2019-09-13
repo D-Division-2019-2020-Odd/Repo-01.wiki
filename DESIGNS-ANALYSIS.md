@@ -62,7 +62,8 @@ The output of the system is a paper bag when the paper roll is input into the ma
  
 [Fig.6 Small Scale Paper Bag Making Machine][10]
 ELECTRICAL COMPONENTS	MECHANICAL COMPONENTS
-CONTROLLER CIRCUIT(ARDUINO UNO BOARD)	PEDESTAL BEARING
+CONTROLLER CIRCUIT
+(ARDUINO UNO BOARD)	PEDESTAL BEARING
 	PULLEY
 	GEAR
 	FOLDING SS ARMS
@@ -75,13 +76,15 @@ CONTROLLER CIRCUIT(ARDUINO UNO BOARD)	PEDESTAL BEARING
 •	The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.
 •	Pneumatic cylinder(s) (sometimes known as air cylinders) are mechanical devices which use the power of compressed gas to produce a force in a reciprocating linear motion.
 •	Pedestal Bearing also called Plummer block or pillow block. It used to provide support for a rotating shaft with the help of compatible bearing & various accessories. Housing material for a pillow block is typically made of cast iron or cast steel.
+
   [Fig.1.1 Arduino UNO Board][6]
   [Fig.7 Pulley ][12]
   [Fig.8 Pedestal Bearing][10]
   [Fig.9 Folding SS Arms ][9]
- [Fig.10 Glue Solenoid Roller][15]
- [Fig.11 Pneumatic Cylinder][12]
+  [Fig.10 Glue Solenoid Roller][15]
+  [Fig.11 Pneumatic Cylinder][12]
   [Fig.12 AC Motor][10]
+
 Advantages:-
 (a)Since it of small scale, reduced number of labourers are needed.
 (b)Have opportunities to create employment on a large scale.
@@ -94,6 +97,7 @@ Disadvantages:-
 (c)Small scale machine industries result in less competitiveness.
 (d)They cannot afford to take any of the long-run risks.
 (e)Results in high administration costs.
+
 ## COST ANALYSIS
 |COMPONENTS |COST|
 |-----------|----|
