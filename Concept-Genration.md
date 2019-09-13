@@ -29,9 +29,14 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/e4fe9595686371fd336fa19ef9e01bedd0bea1cf/Fuction%20Tree.png)
 
-
-
-
+## User And Machine Interaction
+ 
+|  |  USER ACTION |   MACHINE ACTION  | 
+|--|--------------|-------------------|
+|1 | Pressing Button To Start Process| Automatic  Manufacturing Process | 
+|2 | Giving the Paper Roll & glue | Cutting Paper And applying the glue |
+|3 | Setting Design Type  |  Manufacturing of Choosen design |
+|4| Choose Colour        |  Printing Choosen Colour |
 ## Glass Box
 
 ![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/9bba4f930b8a4ddd5ec550cc829e5b2443d18a2a/Glass%20box.png)
