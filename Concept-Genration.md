@@ -49,12 +49,16 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
  |Function|Mean 1|Mean 2|Mean3|Mean 4|
  |--------|------|------|-----|------|
- |Folding paper |Metal piece|Fibre piece|Wooden piece|Metal Piece|
- |Transport|Rope Drive|Belt Drive|Rope Drive|Gear Drive|
- |Applying Glue|Glue bottle|Glue stick|Glue roller|Glue brush|
- |End process|Buzzer|LED|Sound|LED|
-
-
+ |Sense paper|IR Sensor|Manually|Automatic|
+ |Fold Paper|Metal 
+ |Press Paper|
+ |Apply glue|
+ |Press Paper again|
+ |Collect Paper bag|
+ |Completion Inducation|
+ |Move Paper bag|
+ |Accept paper bag|
+ |Store glue|
 
 
 ## DESIGN 1
