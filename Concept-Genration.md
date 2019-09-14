@@ -11,8 +11,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 |--|----------  |---------------|
 |1|Electrical Energy| Manufacturing Process |
 |2|Paper Roll&Glue  | Paper Bag |
-|3| Set the of bag of required size|Paper bag with the required size|
-|4| Design of bag | Paper with the required design and shape|
+
 
 ## List of user action and system behaviour
 | Srl No.| User action | System behaviour|
