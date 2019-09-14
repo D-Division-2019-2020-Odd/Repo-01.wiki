@@ -54,3 +54,12 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  |Transport|Rope Drive|Belt Drive|Rope Drive|Gear Drive|
  |Applying Glue|Glue bottle|Glue stick|Glue roller|Glue brush|
  |End process|Buzzer|LED|Sound|LED|
+
+## THINGS USED
+
+1)Conveyor belt
+2)Metal pipes
+3)Glue spray
+4)Fibre pieces
+5)Bag collector
+6)LED screen
