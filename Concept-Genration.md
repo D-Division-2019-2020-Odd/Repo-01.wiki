@@ -33,7 +33,10 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  
 |  |  USER ACTION |   MACHINE ACTION  | 
 |--|--------------|-------------------|
-|1 | Pressing Button To Start Process| Automatic  Manufacturing Process | 
+|1 | Pressing Button To Start Process| Transport Paper |
+                                      | Cutting paper  | 
+                                      | Folding Paper  |
+                                      |
 |2 | Giving the Paper Roll & glue | Cutting Paper And applying the glue |
 |3 | Setting Design Type  |  Manufacturing of Choosen design |
 |4| Choose Colour        |  Printing Choosen Colour |
