@@ -22,7 +22,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ## List of user action and system behaviour
 | Srl No.| User action | System behaviour|
-|---------|----|--|
+|---|---|---|
 |1|Keep paper|Accept paper|
 | |          |Sense paper|
 | |          |Move paper|
@@ -33,7 +33,8 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 | |          |Move paper bag|
 | |          |Send to collection point|
 | |          |Completion indication|
-|2|Collect paper bag|          |             
+|2|Collect paper bag|          | 
+            
 ![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/a751ba3acaa8162d9d122a3e89f7ef664ad3707e/Black%20box%202.png)
 
 
