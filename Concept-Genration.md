@@ -35,8 +35,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 | |          |Completion indication|
 |2|Collect paper bag|          | 
             
-![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/a751ba3acaa8162d9d122a3e89f7ef664ad3707e/Black%20box%202.png)
-
+![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/97ec8a8f872f0a4e15820f1250a57cd5c8eb6455/Blak%20Box%202.png)
 
 ![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/84a3b3ecc138ce4a1820adb25ff9697050cc3faf/function%20tree%202.png)
 
