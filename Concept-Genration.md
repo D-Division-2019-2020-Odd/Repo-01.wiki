@@ -33,13 +33,12 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  
 |  |  USER ACTION |   MACHINE ACTION  | 
 |--|--------------|-------------------|
-|1 | Pressing Button To Start Process| Transport Paper |
-                                      | Cutting paper  | 
-                                      | Folding Paper  |
-                                      |
-|2 | Giving the Paper Roll & glue | Cutting Paper And applying the glue |
-|3 | Setting Design Type  |  Manufacturing of Choosen design |
-|4| Choose Colour        |  Printing Choosen Colour |
+|1 | Pressing Button To Start Process  | Transport Paper  |
+|  |                                   | Cutting paper  | 
+|  |                                   | Glue  Paper |
+|  |                                   | Folding Paper|
+|2 | Codes  | LED Green Light  |
+         
 ## Glass Box
 
 ![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/9bba4f930b8a4ddd5ec550cc829e5b2443d18a2a/Glass%20box.png)
