@@ -19,8 +19,7 @@ List of user action and system behaviour
 |  1     |Paper roll inserting|Cut paper,Transport paper,Fold paper,Cut paper|
 |  2     |Collect the Bag|LED display| 
 
-![Black box](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Black%20Box.png)
-
+![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/a751ba3acaa8162d9d122a3e89f7ef664ad3707e/Black%20box%202.png)
 ##  Fuctions Of System 
  |  |  Fuctions    |   Sub Fuctions    |
  |--|------------- |-----------------  |
