@@ -47,8 +47,8 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ##  MORPHOLGICAL CHART
 
- |Function|Mean 1|Mean 2|Mean3|Mean 4|
- |--------|------|------|-----|------|
+ |Function|Mean 1|Mean 2|Mean3|
+ |--------|------|------|-----|
  |Sense paper|IR Sensor|Manually|Automatic|
  |Move Paper|Metal rollers|Conveyar belts|
  |Fold Paper|Metal Pipes|Fibre plates|wooden Plates|
