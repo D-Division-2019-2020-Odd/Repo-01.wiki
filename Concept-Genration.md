@@ -46,4 +46,11 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/9bba4f930b8a4ddd5ec550cc829e5b2443d18a2a/Glass%20box.png)
 
+##  MORPHOLGICAL CHART
 
+ |Function|Mean 1|Mean 2|Mean3|Mean 4|
+ |--------|------|------|-----|------|
+ |Folding paper |Metal piece|Fibre piece|Wooden piece|Metal Piece|
+ |Transport|Rope Drive|Belt Drive|Rope Drive|Gear Drive|
+ |Applying Glue|Glue bottle|Glue stick|Glue roller|Glue brush|
+ |End process|Buzzer|LED|Sound|LED|
