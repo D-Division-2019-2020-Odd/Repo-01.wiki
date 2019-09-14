@@ -73,3 +73,5 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 ## DESIGN 2 
  ![Design 2](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/c16ce3136dea7bfccf45abc9df6393f3de2ef7c9/IMG-20190914-WA0012%20(1).jpg)
 
+## DESIGN 3
+![Design 3](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/eea1d82e90e25fc90e2ec71a0e9ef3018ddb98e3/IMG-20190914-WA0012.jpg)
