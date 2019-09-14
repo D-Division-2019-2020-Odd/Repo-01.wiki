@@ -62,4 +62,6 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 3)Glue spray
 4)Fibre pieces
 5)Bag collector
-6)LED screen
+6)LED screen 
+![Design 2](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/c16ce3136dea7bfccf45abc9df6393f3de2ef7c9/IMG-20190914-WA0012%20(1).jpg)##DESIGN 2
+
