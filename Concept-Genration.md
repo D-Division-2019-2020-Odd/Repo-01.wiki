@@ -37,7 +37,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
             
 ![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/97ec8a8f872f0a4e15820f1250a57cd5c8eb6455/Blak%20Box%202.png)
 
-![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/84a3b3ecc138ce4a1820adb25ff9697050cc3faf/function%20tree%202.png)
+![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/57319019b11f85862e012cf889f6154cded3b4c9/Function%20Tree.png)
 
          
 ## Glass Box
