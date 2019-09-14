@@ -30,7 +30,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
  ##  Fuction Tree
 
-![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/e4fe9595686371fd336fa19ef9e01bedd0bea1cf/Fuction%20Tree.png)
+![Fuction Tree](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/84a3b3ecc138ce4a1820adb25ff9697050cc3faf/function%20tree%202.png)
 
 ## User And Machine Interaction
  
