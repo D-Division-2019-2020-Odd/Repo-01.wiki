@@ -20,12 +20,9 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  |  |  Fuctions    |   Sub Fuctions    |
  |--|------------- |-----------------  |
  |1 |Cutting of paper| Precise cutting|
- 
  |2 |Transport of Paper|Folding of Paper|
- 
  |3 | Applying Glue  | Side glue & Bottom Pasting |
-
- |5 | Process End    | By indication with light   | 
+ |4 | Process End    | By indication with light   | 
 
  ##  Fuction Tree
 
