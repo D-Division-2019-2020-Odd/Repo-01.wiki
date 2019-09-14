@@ -43,8 +43,8 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 |2 | Codes  | LED Green Light  |
          
 ## Glass Box
+![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/f29506a829cf660ed04833ba0d39dd728450abc2/Glass%20box%202.png)
 
-![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/9bba4f930b8a4ddd5ec550cc829e5b2443d18a2a/Glass%20box.png)
 
 ##  MORPHOLGICAL CHART
 
