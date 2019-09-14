@@ -14,8 +14,9 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 |3| Set the of bag of required size|Paper bag with the required size|
 |4| Design of bag | Paper with the required design and shape|
 
-List of user action and system behaviour
+## List of user action and system behaviour
 | Srl No.| User action | System behaviour|
+|--------|-------------|-----------------|
 |  1     |Paper roll inserting|Cut paper,Transport paper,Fold paper,Cut paper|
 |  2     |Collect the Bag|LED display| 
 
