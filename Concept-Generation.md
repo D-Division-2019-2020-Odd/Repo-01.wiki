@@ -11,7 +11,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 |1|Sense paper|
 |2|Move paper|
 |3|Fold paper|
-|4|Preass paper|
+|4|Press paper|
 |5|Apply glue|
 |6|Press paper again|
 |7|Collect paper bag|
@@ -21,19 +21,19 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 |11|Store glue|
 
 ## List of user action and system behaviour
-| Srl No.| User action | System behaviour|
+| Sl No.| User action | System behaviour|
 |---|---|---|
-|1|Keep paper|Accept paper|
-| |          |Sense paper|
-| |          |Move paper|
-| |          |Fold paper|
-| |          |Press paper|
-| |          |Apply glue|
-| |          |Press paper again|
-| |          |Move paper bag|
-| |          |Send to collection point|
-| |          |Completion indication|
-|2|Collect paper bag|          | 
+|1|Keep paper|2.Accept paper|
+| |          |3.Sense paper|
+| |          |4.Move paper|
+| |          |5.Fold paper|
+| |          |6.Press paper|
+| |          |7.Apply glue|
+| |          |8.Press paper again|
+| |          |9.Move paper bag|
+| |          |10.Send to collection point|
+| |          |11.Completion indication|
+|12|Collect paper bag|          | 
    
 ## Black box         
 ![Black Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/97ec8a8f872f0a4e15820f1250a57cd5c8eb6455/Blak%20Box%202.png)
