@@ -63,7 +63,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 
 ## DESIGN 1
-
+![Design 1](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/c67b4ef3446902886f17d6f47130ca5b1acac826/design%201.jpeg)
 
 ## THINGS USED
 
