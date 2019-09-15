@@ -64,7 +64,6 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ## DESIGN 1
 
-![Design 1](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/fdbdd3912877507ce9183c4a247d371bbf42497e/IMG-20190914-WA0011.jpg)
 
 ## THINGS USED
 
@@ -76,8 +75,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 
 ## DESIGN 2 
- ![Design 2](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/c16ce3136dea7bfccf45abc9df6393f3de2ef7c9/IMG-20190914-WA0012%20(1).jpg)
-
+ 
 ## THINGS USED
 
 * Conveyor belt
@@ -88,7 +86,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 * LED screen
 
 ## DESIGN 3
-![Design 3](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/95c4c413b197f6b20db63b30c87fec934908734e/IMG_20190914_134455__01.jpg)
+
 
 ## THINGS USED
 
@@ -101,7 +99,6 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ## DESIGN 4 
 
-![Design 4](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/27990076c415ec33337bc821c0f4771d8856a6d6/IMG-20190914-WA0013.jpg)
 
 ## THINGS USED
 
