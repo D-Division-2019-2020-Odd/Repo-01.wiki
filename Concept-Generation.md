@@ -43,7 +43,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
          
 ## Glass Box
-![Glass box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/8bf1e890dfea2716eace6e9830a7f1508fdd57f9/Glass%20Box.png)
+![Glass Box](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/2bf2c87aa029d7fad62a7ecf2df6df39bf13eaa7/glass%20box%202.png)
 
 ##  MORPHOLGICAL CHART
 
