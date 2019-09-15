@@ -67,7 +67,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 
 ## THINGS USED
 
-* Rope drive
+* Conveyar belt in roop size
 * Pulley
 * Fibre plate
 * Bag Collector
