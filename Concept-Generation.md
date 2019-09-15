@@ -56,7 +56,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
  |Apply glue|Syrange by hydrolic|Spraying method|
  |Press Paper again|Metal Pipes|Fibre sheets|Wooden sheets|
  |Collect Paper bag|Wooden box|Metal Box|Plastic box|
- |Completion Inducation|Led light|led screen|burzzer|
+ |Completion Inducation|Led light|led screen|buzzer|
  |Move Paper bag|Metal rollers|Conveyar belt|
  |Accept paper bag|Plastic box|Metal box|
  |Store glue|plastic box|metal box|
