@@ -88,7 +88,7 @@ Design a paper bag manufacturing machine which is automatic and labour friendly.
 * LED screen
 
 ## DESIGN 3
-
+![Design 3](https://raw.githubusercontent.com/D-Division-2019-2020-Odd/Repo-01/95c4c413b197f6b20db63b30c87fec934908734e/IMG_20190914_134455__01.jpg)
 
 ## THINGS USED
 
