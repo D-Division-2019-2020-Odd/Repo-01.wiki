@@ -47,37 +47,38 @@ Disadvantages:-
 (d)They need to be greased at regular intervals of time.
 (e)Machines emit harmful gases.
 ##COST ANALYSIS
-COMPONENTSCOST
-|--------|---|
-ARDUINO UNO BOARD	900
-L293D(2)	800
-MOTORS(3)	2100
-SHEET METAL	200
-CONVEYOR	1000
-ROLLER	400
-STUD	150
-FRAME	900
-FABRICATION	3000
-ASSEMBLING	3000
-OTHER PROCESS CHARGES	2000
-TOTAL	14450
+COMPONENTS COST
+|--------|----|
+|ARDUINO UNO BOARD|900|
+|L293D(2)|800|
+|MOTORS(3)|2100|
+|SHEET METAL|200|
+|CONVEYOR|1000|
+|ROLLER|400|
+|STUD|150|
+|FRAME|900|
+|FABRICATION|3000|
+|ASSEMBLING|3000|
+|OTHER PROCESS CHARGES|2000|
+|TOTAL|14450|
 ________________________________________
 2.Small Scale Paper Bag Making Machine.
 The Paper pulling mechanism is used to pull the paper from the paper roll and by pulling it through the rollers it passes to the folding mechanism where the paper folds from one side and further passes to glueing mechanism where the one-sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and punching on the top side of the bag.[12]
 The output of the system is a paper bag when the paper roll is input into the machine. The motor is used in the system to transmit the power and operate conveyor speed reduction mechanism, feeding and folding mechanism. The paper from the paper roll is pulled with the help of pulling mechanism then this paper which will be passed to the folding mechanism by using roller, belt and conveyor. Glueing mechanism is used in the system to apply glue on the paper. After these operations, the cutting operation is carried out and then punching on the top side of the bag. In this way, the final product is taken out that is a paper bag.[12]
  
 [Fig.6 Small Scale Paper Bag Making Machine][10]
-ELECTRICAL COMPONENTS	MECHANICAL COMPONENTS
-CONTROLLER CIRCUIT
-(ARDUINO UNO BOARD)	PEDESTAL BEARING
-	PULLEY
-	GEAR
-	FOLDING SS ARMS
-	GLUE SOLENOID ROLLER
-	BODY FRAME
-	CONVEYOR BELT
-	PNEUMATIC CYLINDER
-	AC MOTOR
+ELECTRICAL COMPONENTSMECHANICAL COMPONENTS
+|-------------------|--------------------|
+|CONTROLLER|CIRCUIT|
+|(ARDUINO UNO BOARD)|PEDESTAL BEARING|
+	             |PULLEY|
+	              |GEAR|
+	              |FOLDING SS ARMS|
+	              |GLUE SOLENOID ROLLER|
+	              |BODY FRAME|
+	              |CONVEYOR BELT|
+	             |PNEUMATIC CYLINDER|
+|AC MOTOR|
 [10]
 •	The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.
 •	Pneumatic cylinder(s) (sometimes known as air cylinders) are mechanical devices which use the power of compressed gas to produce a force in a reciprocating linear motion.
