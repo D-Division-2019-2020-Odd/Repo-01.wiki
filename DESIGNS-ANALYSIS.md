@@ -5,10 +5,11 @@
 The output of the system developed is a paper envelope when a paper is an input into the machine. This machine mainly consists of components namely MS frame, belt and conveyor, motor, folding machine and electronics circuit. Paper is inserted in the machine which will pass to the folding mechanism by using a belt and conveyor. The lead screw mechanism is used in the system to apply glue on the paper. Three motors are used in the system which is used to operate conveyor, lead screw and folding mechanism. The electronics circuit consist of Arduino and two L293D which able to control the whole envelope making mechanism.[7]
  [Fig.1 Automated paper bag making machine] [7]
 
-|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|
+
+|Mechenical COMPONENTS|Electrical COMPONENTS|
 |---------------------|---------------------|
-|ARDUINO UNO BOARD|JOHNSON GEAR MOTOR|
-|L293D MOTOR DRIVER|LEAD SCREW MOTOR| 
+|JOHNSON GEAR MOTOR|ARDUINO BORD UNO|
+|LEAD SCREW MOTOR| L293D MOTOR DRIVER|
  |FRAME|
  |BELT|
  |STUD|
@@ -47,8 +48,9 @@ Disadvantages:-
 (d)They need to be greased at regular intervals of time.
 (e)Machines emit harmful gases.
 ##COST ANALYSIS
-COMPONENTS COST
-|--------|----|
+
+|COMPONENTS|COST|
+|---------|-----|
 |ARDUINO UNO BOARD|900|
 |L293D(2)|800|
 |MOTORS(3)|2100|
@@ -65,24 +67,23 @@ ________________________________________
 2.Small Scale Paper Bag Making Machine.
 The Paper pulling mechanism is used to pull the paper from the paper roll and by pulling it through the rollers it passes to the folding mechanism where the paper folds from one side and further passes to glueing mechanism where the one-sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and punching on the top side of the bag.[12]
 The output of the system is a paper bag when the paper roll is input into the machine. The motor is used in the system to transmit the power and operate conveyor speed reduction mechanism, feeding and folding mechanism. The paper from the paper roll is pulled with the help of pulling mechanism then this paper which will be passed to the folding mechanism by using roller, belt and conveyor. Glueing mechanism is used in the system to apply glue on the paper. After these operations, the cutting operation is carried out and then punching on the top side of the bag. In this way, the final product is taken out that is a paper bag.[12]
- 
 [Fig.6 Small Scale Paper Bag Making Machine][10]
-ELECTRICAL COMPONENTSMECHANICAL COMPONENTS
-|-------------------|--------------------|
+|MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
+|---------------------|---------------------|
 |CONTROLLER|CIRCUIT|
-|(ARDUINO UNO BOARD)|PEDESTAL BEARING|
-	             |PULLEY|
-	              |GEAR|
-	              |FOLDING SS ARMS|
-	              |GLUE SOLENOID ROLLER|
-	              |BODY FRAME|
-	              |CONVEYOR BELT|
-	             |PNEUMATIC CYLINDER|
-|AC MOTOR|
+|PEDESTAL BEARING|ARDUINO BOARD|
+                 |AC MOTOR|     
+|PULLEY|
+|FOLDING SS ARMS|
+|GLUE SOLENOID Road|
+|BODY FRAME|
+|CONVEYOR BELT|
+|PNEUMATIC CYLINDER|
+                  
 [10]
-•	The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.
-•	Pneumatic cylinder(s) (sometimes known as air cylinders) are mechanical devices which use the power of compressed gas to produce a force in a reciprocating linear motion.
-•	Pedestal Bearing also called Plummer block or pillow block. It used to provide support for a rotating shaft with the help of compatible bearing & various accessories. Housing material for a pillow block is typically made of cast iron or cast steel.
+• The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for the microcontroller. To get started, they are simply connected to a computer with a USB cable or with an AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them. It is featured by the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.
+• Pneumatic cylinder(s) (sometimes known as air cylinders) are mechanical devices which use the power of compressed gas to produce a force in a reciprocating linear motion.
+• Pedestal Bearing also called Plummer block or pillow block. It used to provide support for a rotating shaft with the help of compatible bearing & various accessories. Housing material for a pillow block is typically made of cast iron or cast steel.
 
   [Fig.1.1 Arduino UNO Board][6]
   [Fig.7 Pulley ][12]
@@ -106,6 +107,7 @@ Disadvantages:-
 (e)Results in high administration costs.
 
 ## COST ANALYSIS
+
 |COMPONENTS |COST|
 |-----------|----|
 |CONVEYOR BELT|	275|
