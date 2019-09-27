@@ -25,10 +25,15 @@ The output of the system developed is a paper envelope when a paper is an input 
 •	3 Motors are used to produce torque, especially they are DC Motors.
 •	Sheet Metal is used in fabricating rollers and conveyors and finally in assembling.
  [Fig.2 ARDUINO UNO BOARD][6]
+
  [Fig.3 L293D MOTOR DRIVER BOARD][9]
+
  [Fig.4 JOHNSON GEARED MOTOR ][8]
+
  [Fig.5 STUD][10]
+
  [Fig.6 LEADSCREW MOTOR][8]
+
 Advantages:-
 (a)It cuts down the need for labour in the paper industry.
 (b) By choosing high-quality paper bags, you are adding a professional appeal that consumers love and appreciate.
@@ -41,8 +46,9 @@ Disadvantages:-
 (c)When a man /women are used to machines doing all the work he or she is prone to health challenges like depression, obesity, and hypertension.
 (d)They need to be greased at regular intervals of time.
 (e)Machines emit harmful gases.
-COST ANALYSIS
-COMPONENTS	COST
+##COST ANALYSIS
+COMPONENTSCOST
+|--------|---|
 ARDUINO UNO BOARD	900
 L293D(2)	800
 MOTORS(3)	2100
