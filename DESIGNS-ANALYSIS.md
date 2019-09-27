@@ -67,7 +67,9 @@ ________________________________________
 2.Small Scale Paper Bag Making Machine.
 The Paper pulling mechanism is used to pull the paper from the paper roll and by pulling it through the rollers it passes to the folding mechanism where the paper folds from one side and further passes to glueing mechanism where the one-sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and punching on the top side of the bag.[12]
 The output of the system is a paper bag when the paper roll is input into the machine. The motor is used in the system to transmit the power and operate conveyor speed reduction mechanism, feeding and folding mechanism. The paper from the paper roll is pulled with the help of pulling mechanism then this paper which will be passed to the folding mechanism by using roller, belt and conveyor. Glueing mechanism is used in the system to apply glue on the paper. After these operations, the cutting operation is carried out and then punching on the top side of the bag. In this way, the final product is taken out that is a paper bag.[12]
+
 [Fig.6 Small Scale Paper Bag Making Machine][10]
+
 |MECHANICAL COMPONENTS|ELECTRICAL COMPONENTS|
 |---------------------|---------------------|
 |CONTROLLER|CIRCUIT|
@@ -86,11 +88,17 @@ The output of the system is a paper bag when the paper roll is input into the ma
 • Pedestal Bearing also called Plummer block or pillow block. It used to provide support for a rotating shaft with the help of compatible bearing & various accessories. Housing material for a pillow block is typically made of cast iron or cast steel.
 
   [Fig.1.1 Arduino UNO Board][6]
+
   [Fig.7 Pulley ][12]
+
   [Fig.8 Pedestal Bearing][10]
+
   [Fig.9 Folding SS Arms ][9]
+
   [Fig.10 Glue Solenoid Roller][15]
+
   [Fig.11 Pneumatic Cylinder][12]
+
   [Fig.12 AC Motor][10]
 
 Advantages:-
