@@ -12,3 +12,6 @@
  # Circuit
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Screenshot%20(10).png)
 
+ #  3D model
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG-20191210-WA0039.jpg)
