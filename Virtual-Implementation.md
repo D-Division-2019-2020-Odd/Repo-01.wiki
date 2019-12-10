@@ -15,3 +15,5 @@
  #  3D model
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG-20191210-WA0039.jpg)
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/dc1.png)
