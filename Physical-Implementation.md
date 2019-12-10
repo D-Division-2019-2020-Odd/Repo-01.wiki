@@ -14,3 +14,5 @@
 # Bill of Material
 
  ![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG-20191209-WA0026.jpg)
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG-20191209-WA0027.jpg)
