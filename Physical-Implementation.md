@@ -1,3 +1,11 @@
-# Sprint 1
+# Sprint 1 (Folding)
 
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG_20191210_111751.jpg)
+
+# Sprint2 (Gluing)
+
+
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/IMG_20191210_111811.jpg)
+
+# Sprint 3 (Creasing)
+
