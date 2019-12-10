@@ -10,4 +10,5 @@
 ![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Screenshot%20(64).png)
 
  # Circuit
+![](https://github.com/D-Division-2019-2020-Odd/Repo-01/blob/master/Screenshot%20(10).png)
 
